@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>HoldSpeak</string>
+<key>CFBundleDisplayName</key><string>HoldSpeak</string>
+<key>CFBundleIdentifier</key><string>org.dylanmakes.holdspeak</string>
+<key>CFBundleExecutable</key><string>HoldSpeak</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.0.1</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>LSMinimumSystemVersion</key><string>12.0</string>
+<key>LSUIElement</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>HoldSpeak uses the microphone while you hold your dictation key.</string>
+<key>NSSpeechRecognitionUsageDescription</key><string>HoldSpeak transcribes speech on your Mac while you hold the dictation key.</string>
+</dict></plist>
